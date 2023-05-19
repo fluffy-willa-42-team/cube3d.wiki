@@ -22,7 +22,7 @@ With that out of the way, let's start.
 	- [$y\_{Intercept}$ first step](#y_intercept-first-step)
 	- [$x\_{Intercept}$ first step](#x_intercept-first-step)
 	- [Get Next Step](#get-next-step)
-	- [Get $y\_{Intercept}$ next step](#get-y_intercept-next-step)
+	- [Get $$y\_{Intercept}$$ next step](#get-y_intercept-next-step)
 	- [Get $x\_{Intercept}$ next step](#get-x_intercept-next-step)
 	- [Get Intersection](#get-intersection)
 - [3. Let's add walls](#3-lets-add-walls)
