@@ -63,7 +63,7 @@ For simplification, we will divide the task in smaller ones and draw only a sing
 
 Our ray can be even more simplified as a line between two points.
 
-<img src="asset/2d_map/example_what_we_know.png" width="300"/>
+<img src="https://github.com/fluffy-willa-42-team/cube3d/blob/main/doc/asset/2d_map/example_what_we_know.png" width="300"/>
 
 What we want to find is $(X_{inter}, Y_{inter})$, the coordinates of Intersection.
 
