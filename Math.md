@@ -22,7 +22,7 @@ With that out of the way, let's start.
 	- [$y\_{Intercept}$ first step](#y_intercept-first-step)
 	- [$x\_{Intercept}$ first step](#x_intercept-first-step)
 	- [Get Next Step](#get-next-step)
-	- [Get $$y\_{Intercept}$$ next step](#get-y_intercept-next-step)
+	- [Get $y\_{Intercept}$ next step](#get-y_intercept-next-step)
 	- [Get $x\_{Intercept}$ next step](#get-x_intercept-next-step)
 	- [Get Intersection](#get-intersection)
 - [3. Let's add walls](#3-lets-add-walls)
@@ -55,11 +55,11 @@ In the first place, our ray caster will get the intersection of a wall given a p
 
 This can be difficult to visualize, so instead of going straight in 3D will do a detour towards 2D and draw a flashlight for a 2D game. It essentially the same thing for the 3D game, we would need to draw the map then draw the light emitted by the flashlight until it intersect with a wall.
 
-<img src="asset/2d_map/example_flashlight.png" width="300"/>
+<img src="https://github.com/fluffy-willa-42-team/cube3d/blob/main/doc/asset/2d_map/example_flashlight.png" width="300"/>
 
 For simplification, we will divide the task in smaller ones and draw only a single ray instead of a lot for a flashlight.
 
-<img src="asset/2d_map/example_single_ray.png" width="300"/>
+<img src="https://github.com/fluffy-willa-42-team/cube3d/blob/main/doc/asset/2d_map/example_single_ray.png" width="300"/>
 
 Our ray can be even more simplified as a line between two points.
 
@@ -76,7 +76,7 @@ That means that the point of intersection has to be on either a horizontal line 
 
 So, the intersection is either on a blue or green line.
 
-<img src="asset/2d_map/example_grid.png" width="300"/>
+<img src="https://github.com/fluffy-willa-42-team/cube3d/blob/main/doc/asset/2d_map/example_grid.png" width="300"/>
 
 That mean we can divide our process in two: $X_{Intercept}$ and $Y_{Intercept}$.
 
@@ -96,7 +96,7 @@ $\pm$ is plus or minus
 
 ## $y_{Intercept}$ first step
 
-<img src="asset/math_inter/yInter_init.png" width="300"/>
+<img src="https://github.com/fluffy-willa-42-team/cube3d/blob/main/doc/asset/math_inter/yInter_init.png" width="300"/>
 
 <details open><summary>Definitions</summary><blockquote>
 
@@ -134,7 +134,7 @@ $$yInter_x = P'_y + \Delta x - \overline{A\ yInter}$$
 
 So to find $yInter_x$ we need to find $\overline{A\ yInter}$ which is confidently a side of the triangle formed by $yInter$, > $Player$ and $A$.  
 
-<img src="asset/math_toa.png" width="300"/>
+<img src="https://github.com/fluffy-willa-42-team/cube3d/blob/main/doc/asset/math_toa.png" width="300"/>
 
 With $tan(\alpha) = \dfrac{opposite}{adjacent}$, we can determine that
 
@@ -213,7 +213,7 @@ The math explanation is almost the same as $Y_{Intercept}$ init, but some value 
 You'll see it works the same.  
 <!-- The only thing you need to know before hand is that a distance $\overline{AB}$ can go in the negative. -->
 
-<img src="asset/math_inter/xInter_init.png" width="300"/>
+<img src="https://github.com/fluffy-willa-42-team/cube3d/blob/main/doc/asset/math_inter/xInter_init.png" width="300"/>
 
 <details open><summary>Definitions</summary><blockquote> 
 
@@ -255,7 +255,7 @@ $$xInter_y = P'_x + \Delta y - \overline{A\ xInter}$$
 
 So to find $xInter_y$ we need to find $\overline{A\ xInter}$ which is convinently a side of the triangle formed by $xInter$, $Player$ and $A$.  
 
-<img src="asset/math_toa.png" width="300"/>
+<img src="https://github.com/fluffy-willa-42-team/cube3d/blob/main/doc/asset/math_toa.png" width="300"/>
 
 With $tan(\alpha) = \dfrac{opposite}{adjacent}$, we can determine that  
 $$\overline{A\ xInter} = \dfrac{\Delta x}{tan(\alpha_{ray})}$$  
@@ -330,7 +330,7 @@ Now that we have found the first intersection for both $x$ and $y$ axis, we need
 
 ## Get $y_{Intercept}$ next step
 
-<img src="asset/math_inter/yInter_next.png" width="300"/>
+<img src="https://github.com/fluffy-willa-42-team/cube3d/blob/main/doc/asset/math_inter/yInter_next.png" width="300"/>
  
 <details open><summary>Definitions</summary><blockquote> 
 
@@ -366,7 +366,7 @@ We need to calculate both $\Delta$ but we can see that $\Delta y$ is equal to $1
 
 So the only value missing is $\Delta x$ but we can it inside triangle made by the point $A$, $yInter(i)$ and $yInter(i+1)$. So we can use our favorite trick : trigonometry.  
 
-<img src="asset/math_toa.png" width="300"/>
+<img src="https://github.com/fluffy-willa-42-team/cube3d/blob/main/doc/asset/math_toa.png" width="300"/>
 
 With $tan(\alpha) = \dfrac{opposite}{adjacent}$, we can determine that 
 
@@ -430,7 +430,7 @@ With that done, we have finished a step.
 
 ## Get $x_{Intercept}$ next step
 
-<img src="asset/math_inter/xInter_next.png" width="300"/>
+<img src="https://github.com/fluffy-willa-42-team/cube3d/blob/main/doc/asset/math_inter/xInter_next.png" width="300"/>
  
 <details open><summary>Definitions</summary><blockquote> 
 
@@ -466,7 +466,7 @@ We need to calculate both $\Delta$ but we can see that $\Delta x$ is equal to $1
 
 So the only value missing is $\Delta x$ but we can it inside triangle made by the point $A$, $xInter(i)$ and $xInter(i+1)$. So we can use our favorite trick : trigonometry.  
 
-<img src="asset/math_toa.png" width="300"/>
+<img src="https://github.com/fluffy-willa-42-team/cube3d/blob/main/doc/asset/math_toa.png" width="300"/>
 
 With $tan(\alpha) = \dfrac{opposite}{adjacent}$, we can determine that 
 
@@ -546,7 +546,7 @@ Then we compare the distance of each wall and see which is the closest one, this
 
 Let's image a map like this :
 
-<img src="asset/2d_map/long_map.png" width="500"/>
+<img src="https://github.com/fluffy-willa-42-team/cube3d/blob/main/doc/asset/2d_map/long_map.png" width="500"/>
 
 What would our two loops get us ? The interception of y-axis find a wall in two steps but the problem is the interception of x-axis it has no answer. It will loop until either it is out of the map if you have a check, but if not... it will loop for infinity.
 
@@ -681,7 +681,7 @@ Lets add it.
 
 In the intro, I talked about streching our 2d map game this is where we'll do it.
 
-<img src="asset/2d_map/example_flashlight.png" width="150"/>
+<img src="https://github.com/fluffy-willa-42-team/cube3d/blob/main/doc/asset/2d_map/example_flashlight.png" width="150"/>
 
 // TODO explain 2d expansion with gif
 
@@ -817,29 +817,29 @@ The second is more devious and will force us to execute our mistake to show it.
 
 To the left is the working version and to the right is the one we have in our code.
 
-<img src="asset/draw_wall_fisheye/fisheye_effect.png" width="300"/>
+<img src="https://github.com/fluffy-willa-42-team/cube3d/blob/main/doc/asset/draw_wall_fisheye/fisheye_effect.png" width="300"/>
 
 Something is going absolutely wrong. And it is called the fisheye effect.
 
 The problem is that we expect all point in our screen to be directitly proportional to the distance but in fact the angle at which we look at impact it aswell.
 
-<!-- <img src="asset/draw_wall_fisheye/distance-fisheye.png" width="300"/>
+<!-- <img src="https://github.com/fluffy-willa-42-team/cube3d/blob/main/doc/asset/draw_wall_fisheye/distance-fisheye.png" width="300"/>
 
 Our point I (Intersection) is at a certain angle $\alpha$ but the player is not looking that way. -->
 
 To better imagine this problem let's image a room perfectly round. You would see like this, right ?
 
-<img src="asset/draw_wall_fisheye/fisheye_simple_right.png" width="300"/>
+<img src="https://github.com/fluffy-willa-42-team/cube3d/blob/main/doc/asset/draw_wall_fisheye/fisheye_simple_right.png" width="300"/>
 
 but in our current algorythm it will look like this :
 
-<img src="asset/draw_wall_fisheye/fisheye_simple_wrong.png" width="300"/>
+<img src="https://github.com/fluffy-willa-42-team/cube3d/blob/main/doc/asset/draw_wall_fisheye/fisheye_simple_wrong.png" width="300"/>
 
 because, we define that our wall height is proportional to the distance of that wall and in a circle, every wall is at the same distance so we will have a flat rectangle wall.
 
 This is because our distance should not be the distance directly the orthogonal projection of our point I on the axe of the player direction. 
 
-<img src="asset/draw_wall_fisheye/distance-fisheye.png" width="300"/>
+<img src="https://github.com/fluffy-willa-42-team/cube3d/blob/main/doc/asset/draw_wall_fisheye/distance-fisheye.png" width="300"/>
 
 $I$ : Intersection  
 $I'$ : Orthogonal projection of intersection on the axe of the player direction
@@ -852,7 +852,7 @@ With the graph, it may be easier. To simplify, the distance we want is not $\ove
 
 First, let's see what we have in this problem
 
-<img src="asset/draw_wall_fisheye/fisheye_init.png" width="300"/>
+<img src="https://github.com/fluffy-willa-42-team/cube3d/blob/main/doc/asset/draw_wall_fisheye/fisheye_init.png" width="300"/>
 
 $$I = (\Delta x,\Delta y)$$
 
